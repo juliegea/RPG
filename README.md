@@ -1,7 +1,7 @@
 # ⚔️ RPG por Turnos
 ## Descripción
 
-Juego RPG por turnos desarrollado en Java con interfaz gráfica Swing. El jugador controla un party de 4 personajes (Guerrero, Mago, Arquero, Curador) a través de 5 batallas contra enemigos generados progresivamente, culminando en un jefe final: el Rey sin Rostro.
+Juego RPG por turnos desarrollado en Java con interfaz gráfica Swing. El jugador controla un party de 4 personajes (Guerrero, Mago, Arquero, Curador) a través de 5 batallas contra enemigos generados progresivamente, culminando en un jefe final: el Rey Sin Rostro.
 
 <img width="48%" height="1107" alt="pantallainicio" src="https://github.com/user-attachments/assets/1583065d-af63-4829-9301-b8cca04b008f" />
 <img width="48%" height="1107" alt="finalizacionbatalla" src="https://github.com/user-attachments/assets/3921598f-1179-4159-aaed-514efcc6009f" />
