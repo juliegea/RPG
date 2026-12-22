@@ -1,0 +1,4 @@
+bin/
+.DS_Store
+partida_guardada.txt
+hs_err_pid*.log
